@@ -1,0 +1,9 @@
+RewriteEngine On
+
+# Se for arquivo ou diretório real (assets, css, js, imagens), não reescreve
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Repassa a URL para o index.php
+RewriteRule ^(.*)$ index.php?url=$1 [QSA,L]

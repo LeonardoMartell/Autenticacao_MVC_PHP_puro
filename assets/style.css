@@ -1,0 +1,211 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* ===== BASE ===== */
+body {
+    background: #f4f4f4;
+    min-height: 100vh;
+}
+
+.app-main {
+    padding: 60px 20px;
+}
+
+/* ===== HEADER ===== */
+.app-header {
+    background: white;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    padding: 15px 30px;
+}
+
+.header-container {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 18px;
+    color: #333;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #6a5acd;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.nav-links a:hover {
+    color: #5947d1;
+}
+
+.btn-logout {
+    background: #e74c3c;
+    border: none;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-logout:hover {
+    background: #c0392b;
+}
+
+/* ===== CENTRALIZADORES ===== */
+.center-wrapper {
+    min-height: calc(100vh - 80px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ===== CARDS ===== */
+.card {
+    background: white;
+    width: 100%;
+    max-width: 400px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.card h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+/* ===== FORM ===== */
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 6px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    font-size: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.input-group input:focus {
+    border-color: #6a5acd;
+    outline: none;
+}
+
+.btn-primary {
+    width: 100%;
+    padding: 12px;
+    background: #6a5acd;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.btn-primary:hover {
+    background: #5947d1;
+}
+
+.link {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    text-decoration: none;
+    color: #6a5acd;
+}
+
+/* ===== MESSAGES ===== */
+.error-message {
+    background: #e74c3c;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+/* ===== HOME ===== */
+.home-card {
+    max-width: 500px;
+    text-align: center;
+}
+
+.home-text {
+    color: #555;
+    margin-bottom: 25px;
+    font-size: 15px;
+}
+
+.home-actions {
+    display: flex;
+    justify-content: center;
+}
+
+
+/* ===== LISTA ===== */
+.list-container {
+    max-width: 500px;
+}
+
+.list-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 14px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    background: #f9f9f9;
+}
+
+.list-item:hover {
+    background: #ecebff;
+}
+
+.item-name {
+    font-weight: bold;
+}
+
+.item-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.btn-edit {
+    background: #28a745;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 6px;
+    border: none;
+}
+
+.btn-delete {
+    background: #e55353;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 6px;
+    border: none;
+}
